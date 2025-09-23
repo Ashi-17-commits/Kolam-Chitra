@@ -4,65 +4,65 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 60 40% 98%; /* Very light beige */
+    --foreground: 20 10% 10%;
 
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card: 60 40% 98%;
+    --card-foreground: 20 10% 10%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 60 40% 98%;
+    --popover-foreground: 20 10% 10%;
 
-    --primary: 44 100% 45%; /* Turmeric Yellow */
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 15 80% 55%; /* Burnt Sienna */
+    --primary-foreground: 20 10% 98%;
 
-    --secondary: 236 41% 39%; /* Indigo Blue */
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 275 100% 29%; /* Indigo */
+    --secondary-foreground: 20 10% 98%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 0 78% 63%; /* Coral Pink */
-    --accent-foreground: 0 0% 98%;
+    --muted: 60 20% 94%;
+    --muted-foreground: 20 10% 40%;
+    
+    --accent: 275 100% 29%;
+    --accent-foreground: 20 10% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 44 100% 45%;
+    --border: 60 10% 88%;
+    --input: 60 10% 88%;
+    --ring: 15 80% 55%;
 
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 20 10% 10%;
+    --foreground: 60 40% 98%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 20 10% 10%;
+    --card-foreground: 60 40% 98%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 20 10% 10%;
+    --popover-foreground: 60 40% 98%;
 
-    --primary: 44 100% 45%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 15 80% 55%;
+    --primary-foreground: 20 10% 98%;
 
-    --secondary: 236 41% 39%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 275 100% 35%;
+    --secondary-foreground: 20 10% 98%;
     
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 20 10% 15%;
+    --muted-foreground: 60 20% 65%;
     
-    --accent: 0 78% 63%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 275 100% 35%;
+    --accent-foreground: 20 10% 98%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 44 100% 45%;
+    --border: 20 10% 20%;
+    --input: 20 10% 20%;
+    --ring: 15 80% 55%;
   }
 }
 
@@ -72,18 +72,5 @@
   }
   body {
     @apply bg-background text-foreground;
-  }
-  body::before {
-    content: '';
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background-image: url('/dots-bg.svg');
-    background-repeat: repeat;
-    background-size: 40px 40px;
-    opacity: 0.05;
-    z-index: -1;
   }
 }

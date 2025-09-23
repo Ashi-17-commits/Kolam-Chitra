@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Poppins } from 'next/font/google';
+import { Literata, Poppins } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from "@/components/ui/toaster";
@@ -13,8 +13,14 @@ const poppins = Poppins({
   variable: '--font-poppins',
 });
 
+const literata = Literata({
+  subsets: ['latin'],
+  weight: ['400', '700'],
+  variable: '--font-literata',
+});
+
 export const metadata: Metadata = {
-  title: 'Kolam AI',
+  title: 'Kolam Canvas',
   description: 'Blending Tradition with Technology',
 };
 
@@ -25,9 +31,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={cn('font-body antialiased', poppins.variable)}>
+      <body className={cn('font-body antialiased', poppins.variable, literata.variable)}>
         <AuthProvider>
-          <div className="flex flex-col min-h-screen">
+          <div className="flex flex-col min-h-screen bg-background">
             <Header />
             <main className="flex-1">
               {children}

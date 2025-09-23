@@ -31,7 +31,7 @@ export function MobileNav({ className }: { className?: string }) {
           <div className="flex flex-col space-y-6">
             <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
               <SiteLogo className="h-8 w-8" />
-              <span className="ml-3 text-lg font-semibold font-headline">Kolam AI</span>
+              <span className="ml-3 text-lg font-bold font-headline">Kolam Canvas</span>
             </Link>
             <nav className="flex flex-col space-y-2">
               {navItems.map((item) => (
