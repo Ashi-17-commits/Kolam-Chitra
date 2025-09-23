@@ -2,7 +2,8 @@
 
 import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
 import { getAuth, onAuthStateChanged, signInWithPopup, GoogleAuthProvider, signOut as firebaseSignOut, type User, type Auth } from 'firebase/auth';
-import { app } from '@/lib/firebase'; // Assuming you have this configured
+import { app } from '@/lib/firebase';
+import { useRouter } from 'next/navigation';
 
 interface AuthContextType {
   user: User | null;
@@ -17,6 +18,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
   const [auth, setAuth] = useState<Auth | null>(null);
+  const router = useRouter();
 
   useEffect(() => {
     const authInstance = getAuth(app);
@@ -24,15 +26,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const unsubscribe = onAuthStateChanged(authInstance, (user) => {
       setUser(user);
       setLoading(false);
+      if (user) {
+        router.push('/');
+      }
     });
     return () => unsubscribe();
-  }, []);
+  }, [router]);
 
   const signIn = async () => {
     if (!auth) return;
     const provider = new GoogleAuthProvider();
     try {
       await signInWithPopup(auth, provider);
+      // The onAuthStateChanged listener will handle the redirect
     } catch (error) {
       console.error("Error during sign-in:", error);
     }
@@ -42,7 +48,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!auth) return;
     try {
       await firebaseSignOut(auth);
-    } catch (error) {
+      router.push('/login');
+    } catch (error)
       console.error("Error during sign-out:", error);
     }
   };

@@ -5,9 +5,10 @@ import { Button } from './ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from './ui/dropdown-menu';
 import { LogIn, LogOut, User } from 'lucide-react';
+import Link from 'next/link';
 
 export function AuthButton() {
-  const { user, signIn, signOut } = useAuth();
+  const { user, signOut } = useAuth();
 
   if (user) {
     return (
@@ -38,9 +39,11 @@ export function AuthButton() {
   }
 
   return (
-    <Button onClick={signIn}>
-      <LogIn className="mr-2 h-4 w-4" />
-      Login
+    <Button asChild>
+      <Link href="/login">
+        <LogIn className="mr-2 h-4 w-4" />
+        Login
+      </Link>
     </Button>
   );
 }

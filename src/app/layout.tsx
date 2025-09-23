@@ -1,3 +1,5 @@
+'use client';
+
 import type { Metadata } from 'next';
 import { Literata, Playfair_Display } from 'next/font/google';
 import './globals.css';
@@ -6,6 +8,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { AuthProvider } from '@/components/auth-provider';
+import { usePathname } from 'next/navigation';
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -24,6 +27,25 @@ export const metadata: Metadata = {
   description: 'Blending Tradition with Technology',
 };
 
+
+function SiteLayout({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+
+  if (pathname === '/login') {
+    return <>{children}</>;
+  }
+
+  return (
+     <div className="flex flex-col min-h-screen bg-background">
+        <Header />
+        <main className="flex-1">
+          {children}
+        </main>
+        <Footer />
+      </div>
+  )
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -33,13 +55,9 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={cn('font-body antialiased', playfair.variable, literata.variable)}>
         <AuthProvider>
-          <div className="flex flex-col min-h-screen bg-background">
-            <Header />
-            <main className="flex-1">
-              {children}
-            </main>
-            <Footer />
-          </div>
+          <SiteLayout>
+            {children}
+          </SiteLayout>
           <Toaster />
         </AuthProvider>
       </body>
