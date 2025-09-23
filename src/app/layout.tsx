@@ -1,5 +1,3 @@
-'use client';
-
 import type { Metadata } from 'next';
 import { Literata, Playfair_Display } from 'next/font/google';
 import './globals.css';
@@ -27,8 +25,8 @@ export const metadata: Metadata = {
   description: 'Blending Tradition with Technology',
 };
 
-
 function SiteLayout({ children }: { children: React.ReactNode }) {
+  'use client';
   const pathname = usePathname();
 
   if (pathname === '/login') {
