@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -21,6 +21,19 @@ export default function LearnPage() {
     console.log("Playing audio for:", story);
   };
 
+  const groupedKolams = useMemo(() => {
+    return kolams.reduce((acc, kolam) => {
+      const { complexity } = kolam;
+      if (!acc[complexity]) {
+        acc[complexity] = [];
+      }
+      acc[complexity].push(kolam);
+      return acc;
+    }, {} as Record<'simple' | 'intermediate' | 'advanced', Kolam[]>);
+  }, []);
+
+  const complexityOrder: ('simple' | 'intermediate' | 'advanced')[] = ['simple', 'intermediate', 'advanced'];
+
   return (
     <div className="container py-12 md:py-24">
       <div className="text-center mb-12">
@@ -32,30 +45,35 @@ export default function LearnPage() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        {kolams.map((kolam) => (
-          <Card key={kolam.id} className="flex flex-col overflow-hidden hover:shadow-xl transition-shadow duration-300">
-            <CardHeader className="p-0">
-              <div className="aspect-square relative">
-                <Image
-                  src={kolam.image.imageUrl}
-                  alt={kolam.name}
-                  fill
-                  className="object-cover"
-                />
-              </div>
-            </CardHeader>
-            <CardContent className="p-6 flex-grow">
-              <Badge variant={kolam.complexity === 'simple' ? 'default' : kolam.complexity === 'intermediate' ? 'secondary' : 'destructive'} className="mb-2 capitalize">{kolam.complexity}</Badge>
-              <CardTitle className="font-headline text-2xl">{kolam.name}</CardTitle>
-              <CardDescription className="mt-2 line-clamp-3">{kolam.story}</CardDescription>
-            </CardContent>
-            <CardFooter className="p-6 pt-0">
-              <Button onClick={() => setSelectedKolam(kolam)} className="w-full">
-                Learn More
-              </Button>
-            </CardFooter>
-          </Card>
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+        {complexityOrder.map((complexity) => (
+          <div key={complexity} className="space-y-8">
+            <h2 className="text-2xl font-bold font-headline text-center capitalize">{complexity}</h2>
+            {(groupedKolams[complexity] || []).map((kolam) => (
+              <Card key={kolam.id} className="flex flex-col overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                <CardHeader className="p-0">
+                  <div className="aspect-square relative">
+                    <Image
+                      src={kolam.image.imageUrl}
+                      alt={kolam.name}
+                      fill
+                      className="object-cover"
+                    />
+                  </div>
+                </CardHeader>
+                <CardContent className="p-6 flex-grow">
+                  <Badge variant={kolam.complexity === 'simple' ? 'default' : kolam.complexity === 'intermediate' ? 'secondary' : 'destructive'} className="mb-2 capitalize">{kolam.complexity}</Badge>
+                  <CardTitle className="font-headline text-2xl">{kolam.name}</CardTitle>
+                  <CardDescription className="mt-2 line-clamp-3">{kolam.story}</CardDescription>
+                </CardContent>
+                <CardFooter className="p-6 pt-0">
+                  <Button onClick={() => setSelectedKolam(kolam)} className="w-full">
+                    Learn More
+                  </Button>
+                </CardFooter>
+              </Card>
+            ))}
+          </div>
         ))}
       </div>
 
