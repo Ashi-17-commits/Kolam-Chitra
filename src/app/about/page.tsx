@@ -25,9 +25,9 @@ export default function AboutPage() {
             </CardHeader>
             <CardContent className="space-y-4 text-muted-foreground flex-grow">
                <ul className="list-disc list-inside space-y-2">
-                <li><span className="font-semibold text-foreground">Preserve:</span> Digitally archive and document traditional Kolam patterns.</li>
-                <li><span className="font-semibold text-foreground">Educate:</span> Provide an interactive platform for learning the stories and techniques behind Kolam.</li>
-                <li><span className="font-semibold text-foreground">Inspire:</span> Use AI to generate unique Kolam variations, pushing the boundaries of this traditional art form.</li>
+                <li><span className="font-bold text-foreground">Preserve:</span> Digitally archive and document traditional Kolam patterns.</li>
+                <li><span className="font-bold text-foreground">Educate:</span> Provide an interactive platform for learning the stories and techniques behind Kolam.</li>
+                <li><span className="font-bold text-foreground">Inspire:</span> Use AI to generate unique Kolam variations, pushing the boundaries of this traditional art form.</li>
               </ul>
             </CardContent>
           </Card>

@@ -178,14 +178,14 @@ export default function GeneratePage() {
                 {result && (
                   <div className='space-y-8'>
                     <div>
-                      <h3 className="text-xl font-semibold font-headline flex items-center mb-2">
+                      <h3 className="text-xl font-bold font-headline flex items-center mb-2">
                         <Microscope className="mr-2 h-5 w-5 text-primary" />
                         Analysis of Original
                       </h3>
                       <p className="text-muted-foreground whitespace-pre-wrap">{result.analysis}</p>
                     </div>
                      <div>
-                      <h3 className="text-xl font-semibold font-headline flex items-center mb-4">
+                      <h3 className="text-xl font-bold font-headline flex items-center mb-4">
                         <Lightbulb className="mr-2 h-5 w-5 text-primary" />
                         New Design Suggestions
                       </h3>
