@@ -14,6 +14,29 @@ The application is built with a modern tech stack, including **Next.js**, **Reac
 
 ## Technical Overview
 
-*   **Frontend**: Built with **Next.js** and **React**, using **ShadCN UI** components for a polished and consistent user interface, styled with **Tailwind CSS**.
-*   **Backend & AI**: Server-side logic and generative AI capabilities are handled by **Genkit**. The core AI feature is an agent that analyzes Kolam images and generates new design concepts based on a user's prompt and uploaded image.
-*   **Authentication**: **Firebase Authentication** is used to manage user sign-in via Google, providing a secure and seamless login experience.
+The application is built on a modern, server-centric architecture designed for performance, scalability, and a rich user experience.
+
+### Frontend
+
+*   **Framework**: **Next.js (App Router)** is used as the primary React framework. It enables a hybrid approach with both Server Components (for performance and SEO) and Client Components (for interactivity).
+*   **Language**: **TypeScript** is used for all frontend and backend code, providing static typing to improve code quality and maintainability.
+*   **Core Library**: **React** is the foundational library for building the user interface's component-based architecture.
+
+### UI & Styling
+
+*   **Component Library**: **ShadCN UI** provides a set of reusable and accessible UI components (like Buttons, Cards, Dialogs) that are built on top of Radix UI primitives.
+*   **Styling Engine**: **Tailwind CSS** is used for all styling. It's a utility-first CSS framework that allows for rapid UI development directly within the markup.
+*   **Icons**: **Lucide React** is used for a consistent and clean set of icons throughout the application.
+*   **Fonts**: **Google Fonts** (`Literata` and `Playfair Display`) are used to create a distinct and elegant typographic style.
+
+### Backend & AI
+
+*   **Generative AI Toolkit**: **Genkit** (specifically `@genkit-ai/googleai` and `@genkit-ai/next`) is the core of the AI functionality. It is used to define server-side "flows" that orchestrate calls to generative models.
+*   **AI Model**: The application uses **Google's Gemini 2.5 Flash model** for the image analysis and creative generation tasks in the "Generate" feature.
+*   **Schema & Validation**: **Zod** is used to define and enforce strict data schemas for the inputs and outputs of the AI flows, ensuring type safety and predictable data structures.
+*   **Server-Side Logic**: **Next.js Server Actions and Route Handlers** are used to expose the Genkit flows to the frontend, allowing client components to securely call server-side functions.
+
+### Authentication
+
+*   **Service**: **Firebase Authentication** is used to manage user identity.
+*   **Method**: The application is configured for **Google Sign-In**, allowing users to securely log in with their Google accounts without needing to create a separate password.
