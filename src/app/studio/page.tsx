@@ -12,6 +12,19 @@ import { Textarea } from '@/components/ui/textarea';
 import { Loader2, Wand2, Lightbulb, Microscope } from 'lucide-react';
 import { analyzeAndGenerateKolam, type KolamAnalysisOutput } from '@/ai/flows/kolam-ai-flow';
 
+const fileToDataUri = (file: File): Promise<string> => {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      resolve(reader.result as string);
+    };
+    reader.onerror = (error) => {
+      reject(error);
+    };
+    reader.readAsDataURL(file);
+  });
+};
+
 export default function StudioPage() {
   const [prompt, setPrompt] = useState('Analyze this Kolam and suggest new designs inspired by its geometry.');
   const [imageFile, setImageFile] = useState<File | null>(null);
@@ -46,22 +59,16 @@ export default function StudioPage() {
     setResult(null);
 
     try {
-      const reader = new FileReader();
-      reader.readAsDataURL(imageFile);
-      reader.onload = async () => {
-        const photoDataUri = reader.result as string;
-        const output = await analyzeAndGenerateKolam({ photoDataUri, prompt });
-        setResult(output);
-      };
-      reader.onerror = (error) => {
-        throw new Error('Failed to read file: ' + error);
-      }
+      const photoDataUri = await fileToDataUri(imageFile);
+      const output = await analyzeAndGenerateKolam({ photoDataUri, prompt });
+      setResult(output);
     } catch (error) {
       console.error(error);
       toast({
         variant: 'destructive',
         title: 'Analysis Failed',
-        description: 'Something went wrong while analyzing the Kolam. Please try again.',
+        description:
+          'Something went wrong while analyzing the Kolam. Please try again.',
       });
     } finally {
       setIsLoading(false);
