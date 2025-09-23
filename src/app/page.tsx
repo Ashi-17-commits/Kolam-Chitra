@@ -38,7 +38,7 @@ export default function Home() {
       <section 
         className="relative flex flex-col items-center justify-center text-center py-20 md:py-32 lg:py-40 px-4 text-white overflow-hidden"
         style={{
-          backgroundImage: `url('https://media.istockphoto.com/id/486069826/photo/rangoli-an-indian-traditional-power-drawing.jpg?s=1024x1024&w=is&k=20&c=HB9XvM6Ia28Wy98lV5xFnTTE-fyWHBQVBLtMAXS0BBY=')`,
+          backgroundImage: `url('https://images.unsplash.com/photo-1739242895556-b1750c6f25de?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a29sYW18ZW58MHx8MHx8fDA%3D')`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
