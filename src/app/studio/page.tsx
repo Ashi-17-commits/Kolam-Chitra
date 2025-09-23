@@ -162,9 +162,6 @@ export default function StudioPage() {
                       <div className="space-y-4">
                         {result.suggestions.map((suggestion, index) => (
                           <div key={index} className="p-4 bg-secondary/50 rounded-lg">
-                            <div className="aspect-square relative w-full border rounded-lg overflow-hidden mb-4">
-                               <Image src={suggestion.image} alt={suggestion.name} fill className="object-cover" />
-                            </div>
                             <h4 className="font-bold">{suggestion.name}</h4>
                             <p className="text-sm text-muted-foreground">{suggestion.description}</p>
                           </div>

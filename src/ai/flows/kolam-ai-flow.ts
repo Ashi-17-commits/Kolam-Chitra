@@ -23,7 +23,6 @@ export type KolamAnalysisInput = z.infer<typeof KolamAnalysisInputSchema>;
 const KolamSuggestionSchema = z.object({
   name: z.string().describe('The name of the suggested new Kolam design.'),
   description: z.string().describe('A brief description of the new design concept.'),
-  image: z.string().describe('The generated image of the new Kolam design as a data URI.'),
 });
 
 const KolamAnalysisOutputSchema = z.object({
@@ -53,8 +52,7 @@ const analysisPrompt = ai.definePrompt({
 1.  Based on your analysis, brainstorm three distinct and creative new Kolam design ideas.
 2.  For each suggestion, provide a unique name and a short, inspiring description.
 3.  The suggestions should be variations or evolutions of the original's geometric and stylistic themes. For example, you could suggest combining it with another form, altering the symmetry, or introducing a new motif.
-4.  Do not generate images yet. That will be done in a later step.
-5.  Populate the 'suggestions' array with these ideas, leaving the 'image' field empty for now.
+4.  Populate the 'suggestions' array with these ideas.
 
 User's Request: {{{prompt}}}
 Kolam Image: {{media url=photoDataUri}}`,
@@ -72,25 +70,6 @@ const kolamAnalysisFlow = ai.defineFlow(
       throw new Error('Analysis prompt failed to produce output.');
     }
 
-    const imageGenerationPromises = output.suggestions.map(async (suggestion) => {
-        const { media } = await ai.generate({
-          model: 'googleai/imagen-4.0-fast-generate-001',
-          prompt: `Generate a minimalist, elegant Kolam design based on this concept: "${suggestion.name}: ${suggestion.description}". The design should be a clean, white line drawing on a plain, dark terracotta background. Focus on the geometric purity of the form.`,
-          config: {
-            aspectRatio: '1:1',
-          }
-        });
-        return {
-            ...suggestion,
-            image: media.url!,
-        };
-    });
-
-    const suggestionsWithImages = await Promise.all(imageGenerationPromises);
-
-    return {
-        ...output,
-        suggestions: suggestionsWithImages,
-    };
+    return output;
   }
 );
