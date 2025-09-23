@@ -9,25 +9,25 @@
     {
       "id": "kolam-1",
       "description": "A person drawing a traditional dot-grid kolam with chalk.",
-      "imageUrl": "https://cdn.pixabay.com/photo/2012/07/09/07/21/mandala-52008_1280.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1739242895556-b1750c6f25de?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a29sYW18ZW58MHx8MHx8fDA%3D",
       "imageHint": "traditional kolam"
     },
     {
       "id": "kolam-2",
       "description": "A complex star-shaped Kolam with multiple layers.",
-      "imageUrl": "https://images.unsplash.com/photo-1739242895556-b1750c6f25de?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a29sYW18ZW58MHx8MHx8fDA%3D",
+      "imageUrl": "https://images.unsplash.com/photo-1739242895622-ed842c09d596?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8a29sYW18ZW58MHx8MHx8fDA%3D",
       "imageHint": "geometric pattern"
     },
     {
       "id": "kolam-3",
       "description": "A fish-themed Kolam symbolizing prosperity.",
-      "imageUrl": "https://images.unsplash.com/photo-1617251333333-4a7f3e3a3e3e?auto=format&fit=crop&w=900&q=80",
+      "imageUrl": "https://cdn.pixabay.com/photo/2012/07/09/07/21/mandala-52008_1280.jpg",
       "imageHint": "symmetric design"
     },
     {
       "id": "kolam-5",
       "description": "An intricate, circular Kolam with a lotus at its center.",
-      "imageUrl": "https://images.unsplash.com/photo-1739242895622-ed842c09d596?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8a29sYW18ZW58MHx8MHx8fDA%3D",
+      "imageUrl": "https://images.unsplash.com/photo-1617251333333-4a7f3e3a3e3e?auto=format&fit=crop&w=900&q=80",
       "imageHint": "mandala art"
     }
   ]
