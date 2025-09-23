@@ -35,30 +35,40 @@ export default function Home() {
 
   return (
     <>
-      <section className="flex flex-col items-center justify-center text-center py-20 md:py-32 lg:py-40 px-4">
-        <div className="relative flex items-center justify-center mb-8">
-          <div className="absolute inset-0 bg-primary/10 rounded-full blur-3xl w-72 h-72"></div>
-          <SiteLogo className="w-28 h-28 relative" />
-        </div>
-        <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-4 font-headline text-foreground">
-          KolamChitra
-        </h1>
-        <p className="max-w-3xl mx-auto text-muted-foreground md:text-xl mb-8">
-          Blending Tradition with Technology. Explore, create, and learn about the timeless art of Kolam.
-        </p>
-        <div className="flex flex-wrap justify-center gap-4">
-          <Link href="/practice">
-            <Button size="lg">
-              <Brush className="mr-2" />
-              Start Drawing
-            </Button>
-          </Link>
-          <Link href="/learn">
-            <Button size="lg" variant="secondary">
-              <BookOpen className="mr-2" />
-              Explore Designs
-            </Button>
-          </Link>
+      <section 
+        className="relative flex flex-col items-center justify-center text-center py-20 md:py-32 lg:py-40 px-4 text-white overflow-hidden"
+        style={{
+          backgroundImage: `url('https://media.istockphoto.com/id/486069826/photo/rangoli-an-indian-traditional-power-drawing.jpg?s=1024x1024&w=is&k=20&c=HB9XvM6Ia28Wy98lV5xFnTTE-fyWHBQVBLtMAXS0BBY=')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
+        <div className="absolute inset-0 bg-black/50 z-0"></div>
+        <div className="relative z-10 flex flex-col items-center">
+            <div className="relative flex items-center justify-center mb-8">
+            <div className="absolute inset-0 bg-primary/10 rounded-full blur-3xl w-72 h-72"></div>
+            <SiteLogo className="w-28 h-28 relative" />
+            </div>
+            <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-4 font-headline">
+            KolamChitra
+            </h1>
+            <p className="max-w-3xl mx-auto text-gray-200 md:text-xl mb-8">
+            Blending Tradition with Technology. Explore, create, and learn about the timeless art of Kolam.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+            <Link href="/practice">
+                <Button size="lg">
+                <Brush className="mr-2" />
+                Start Drawing
+                </Button>
+            </Link>
+            <Link href="/learn">
+                <Button size="lg" variant="secondary">
+                <BookOpen className="mr-2" />
+                Explore Designs
+                </Button>
+            </Link>
+            </div>
         </div>
       </section>
 
