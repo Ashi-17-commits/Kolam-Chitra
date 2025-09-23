@@ -31,7 +31,7 @@ export default function PracticePage({ params }: { params: { id: string } }) {
         <Card>
             <CardHeader>
                 <CardTitle className="text-3xl font-headline">Practice: {kolam.name}</CardTitle>
-                <CardDescription>Trace the pattern to learn its form. Click and drag to draw.</CardDescription>
+                <CardDescription>Trace the pattern to learn its form. Earn points for accuracy and completion!</CardDescription>
             </CardHeader>
             <CardContent>
                 <InteractiveCanvas
