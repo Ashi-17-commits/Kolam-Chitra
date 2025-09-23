@@ -1,11 +1,21 @@
 import type { Metadata } from 'next';
+import { Poppins } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from "@/components/ui/toaster";
+import { Header } from '@/components/layout/header';
+import { Footer } from '@/components/layout/footer';
+import { AuthProvider } from '@/components/auth-provider';
+
+const poppins = Poppins({
+  subsets: ['latin'],
+  weight: ['400', '600', '700'],
+  variable: '--font-poppins',
+});
 
 export const metadata: Metadata = {
-  title: 'Kolam Canvas',
-  description: 'Preserving and reimagining Kolam art',
+  title: 'Kolam AI',
+  description: 'Blending Tradition with Technology',
 };
 
 export default function RootLayout({
@@ -15,14 +25,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400;1,7..72,700&display=swap" rel="stylesheet" />
-      </head>
-      <body className={cn('font-body antialiased')}>
-        {children}
-        <Toaster />
+      <body className={cn('font-body antialiased', poppins.variable)}>
+        <AuthProvider>
+          <div className="flex flex-col min-h-screen">
+            <Header />
+            <main className="flex-1">
+              {children}
+            </main>
+            <Footer />
+          </div>
+          <Toaster />
+        </AuthProvider>
       </body>
     </html>
   );

@@ -9,17 +9,17 @@ export function SiteLogo(props: SVGProps<SVGSVGElement>) {
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
-      strokeWidth="2"
+      strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
       className={cn("text-primary", props.className)}
     >
-      <title>Kolam Canvas Logo</title>
-      <path d="M12 2L12 22" />
-      <path d="M12 12C16.4183 12 20 8.41828 20 4" />
-      <path d="M12 12C7.58172 12 4 15.5817 4 20" />
-      <path d="M12 12C7.58172 12 4 8.41828 4 4" />
-      <path d="M12 12C16.4183 12 20 15.5817 20 20" />
+      <title>Kolam AI Logo</title>
+      <path d="M12 2v20" />
+      <path d="M5 12a7 7 0 1 0 14 0 7 7 0 1 0-14 0" />
+      <path d="M12 5a7 7 0 1 0 0 14 7 7 0 1 0 0-14" />
+      <path d="M5 5a7 7 0 0 1 7 7 7 7 0 0 1 7-7" />
+      <path d="M19 19a7 7 0 0 1-7-7 7 7 0 0 1-7 7" />
     </svg>
   );
 }
