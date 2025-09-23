@@ -3,43 +3,43 @@
     {
       "id": "hero",
       "description": "A beautiful and intricate Kolam design on a traditional surface.",
-      "imageUrl": "https://images.unsplash.com/photo-1694949308646-c8850c9f34a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1694949308646-c8850c9f34a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80",
       "imageHint": "kolam art"
     },
     {
       "id": "kolam-1",
       "description": "A person drawing a traditional dot-grid kolam with chalk.",
-      "imageUrl": "https://images.unsplash.com/photo-1715783513337-183d37c59c5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1715783513337-183d37c59c5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
       "imageHint": "traditional kolam"
     },
     {
       "id": "kolam-2",
       "description": "A complex star-shaped Kolam with multiple layers.",
-      "imageUrl": "https://images.unsplash.com/photo-1599422847683-e84b3d320952?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1964&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1599422847683-e84b3d320952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1964&q=80",
       "imageHint": "geometric pattern"
     },
     {
       "id": "kolam-3",
       "description": "A fish-themed Kolam symbolizing prosperity.",
-      "imageUrl": "https://images.unsplash.com/photo-1534439899395-585c278c7a6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1534439899395-585c278c7a6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
       "imageHint": "symmetric design"
     },
     {
       "id": "kolam-4",
       "description": "A spiraling Kolam representing the flow of life.",
-      "imageUrl": "https://images.unsplash.com/photo-1592342632531-6f60a2576ab8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1592342632531-6f60a2576ab8?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
       "imageHint": "line art"
     },
     {
       "id": "kolam-5",
       "description": "An intricate lotus mandala kolam.",
-      "imageUrl": "https://images.unsplash.com/photo-1579624320904-c5cf15579f39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1579624320904-c5cf15579f39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80",
       "imageHint": "mandala pattern"
     },
     {
       "id": "kolam-6",
       "description": "A beautiful peacock kolam.",
-      "imageUrl": "https://images.unsplash.com/photo-1603030002297-85e206a2285a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2083&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1603030002297-85e206a2285a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2083&q=80",
       "imageHint": "indian pattern"
     }
   ]

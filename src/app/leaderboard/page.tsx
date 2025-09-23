@@ -4,11 +4,11 @@ import { Crown, Medal, Trophy } from "lucide-react";
 
 // Mock data - replace with real data from Firestore
 const leaderboardData = [
-  { rank: 1, name: 'Anika Sharma', score: 12580, avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026704d' },
-  { rank: 2, name: 'Rohan Mehta', score: 11230, avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026704e' },
-  { rank: 3, name: 'Priya Patel', score: 10560, avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026704f' },
-  { rank: 4, name: 'Siddharth Rao', score: 9870, avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026704a' },
-  { rank: 5, name: 'Mira Desai', score: 9500, avatar: 'https://i.pravatar.cc/150?u=a042581f4e29026704b' },
+  { rank: 1, name: 'Anika Sharma', score: 12580, avatar: 'https://picsum.photos/seed/a042581f4e29026704d/150/150' },
+  { rank: 2, name: 'Rohan Mehta', score: 11230, avatar: 'https://picsum.photos/seed/a042581f4e29026704e/150/150' },
+  { rank: 3, name: 'Priya Patel', score: 10560, avatar: 'https://picsum.photos/seed/a042581f4e29026704f/150/150' },
+  { rank: 4, name: 'Siddharth Rao', score: 9870, avatar: 'https://picsum.photos/seed/a042581f4e29026704a/150/150' },
+  { rank: 5, name: 'Mira Desai', score: 9500, avatar: 'https://picsum.photos/seed/a042581f4e29026704b/150/150' },
 ];
 
 const RankIcon = ({ rank }: { rank: number }) => {
