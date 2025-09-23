@@ -30,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body className={cn('font-body antialiased', poppins.variable, literata.variable)}>
         <AuthProvider>
           <div className="flex flex-col min-h-screen bg-background">
