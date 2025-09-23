@@ -3,7 +3,6 @@ import { placeholderImages } from './placeholder-images.json';
 
 const kolamImages = {
   '1': placeholderImages.find(p => p.id === 'kolam-1')!,
-  '2': placeholderImages.find(p => p.id === 'kolam-2')!,
   '3': placeholderImages.find(p => p.id === 'kolam-3')!,
   '5': placeholderImages.find(p => p.id === 'kolam-5')!,
 };
@@ -15,13 +14,6 @@ export const kolams: Kolam[] = [
     story: 'This basic Kolam, often one of the first taught to beginners, represents happiness and new beginnings. Its four-petal design is a tribute to the four directions and the balance of nature.',
     complexity: 'simple',
     image: kolamImages['1'],
-  },
-  {
-    id: 'star-of-creation',
-    name: 'Star of Creation',
-    story: 'The six-pointed star, or Shatkona, is a powerful symbol in Hindu philosophy, representing the union of masculine and feminine energies. This Kolam is drawn during festivals to invoke divine harmony.',
-    complexity: 'simple',
-    image: kolamImages['2'],
   },
   {
     id: 'twin-fish',
