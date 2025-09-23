@@ -52,7 +52,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-4 font-headline">
             KolamChitra
             </h1>
-            <p className="max-w-3xl mx-auto text-gray-200 md:text-xl mb-8">
+            <p className="max-w-3xl mx-auto text-gray-200 md:text-xl mb-8 font-bold">
             Blending Tradition with Technology. Explore, create, and learn about the timeless art of Kolam.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
