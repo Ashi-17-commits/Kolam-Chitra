@@ -6,6 +6,7 @@ const kolamImages = {
   '2': placeholderImages.find(p => p.id === 'kolam-2')!,
   '3': placeholderImages.find(p => p.id === 'kolam-3')!,
   '4': placeholderImages.find(p => p.id === 'kolam-4')!,
+  '5': placeholderImages.find(p => p.id === 'kolam-5')!,
 };
 
 export const kolams: Kolam[] = [
@@ -36,5 +37,12 @@ export const kolams: Kolam[] = [
     story: 'This single, unbroken line represents the interconnectedness of all things and the cyclical nature of life. It is a meditative pattern, reminding the artist of the endless flow of energy in the universe.',
     complexity: 'intermediate',
     image: kolamImages['4'],
+  },
+    {
+    id: 'lotus-mandala',
+    name: 'Lotus Mandala',
+    story: 'The lotus flower, a symbol of purity, enlightenment, and rebirth, is a central motif in this intricate design. This Kolam is often drawn during spiritual ceremonies to create a sacred space.',
+    complexity: 'advanced',
+    image: kolamImages['5'],
   },
 ];
