@@ -14,7 +14,7 @@ export function SiteLogo(props: SVGProps<SVGSVGElement>) {
       strokeLinejoin="round"
       className={cn("text-primary", props.className)}
     >
-      <title>Kolam Muse Logo</title>
+      <title>KolamChitra Logo</title>
       <path d="M12 2v20" />
       <path d="M5 12a7 7 0 1 0 14 0 7 7 0 1 0-14 0" />
       <path d="M12 5a7 7 0 1 0 0 14 7 7 0 1 0 0-14" />

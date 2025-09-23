@@ -20,7 +20,7 @@ const literata = Literata({
 });
 
 export const metadata: Metadata = {
-  title: 'Kolam Muse',
+  title: 'KolamChitra',
   description: 'Blending Tradition with Technology',
 };
 

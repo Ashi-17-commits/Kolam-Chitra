@@ -41,7 +41,7 @@ export default function Home() {
           <SiteLogo className="w-28 h-28 relative" />
         </div>
         <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-4 font-headline text-foreground">
-          Kolam Muse
+          KolamChitra
         </h1>
         <p className="max-w-3xl mx-auto text-muted-foreground md:text-xl mb-8">
           Blending Tradition with Technology. Explore, create, and learn about the timeless art of Kolam.
