@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Literata, Poppins } from 'next/font/google';
+import { Literata, Playfair_Display } from 'next/font/google';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Toaster } from "@/components/ui/toaster";
@@ -7,10 +7,10 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { AuthProvider } from '@/components/auth-provider';
 
-const poppins = Poppins({
+const playfair = Playfair_Display({
   subsets: ['latin'],
   weight: ['400', '600', '700'],
-  variable: '--font-poppins',
+  variable: '--font-playfair',
 });
 
 const literata = Literata({
@@ -31,7 +31,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={cn('font-body antialiased', poppins.variable, literata.variable)}>
+      <body className={cn('font-body antialiased', playfair.variable, literata.variable)}>
         <AuthProvider>
           <div className="flex flex-col min-h-screen bg-background">
             <Header />

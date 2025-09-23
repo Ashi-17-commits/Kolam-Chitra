@@ -17,7 +17,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['var(--font-poppins)', 'sans-serif'],
+        body: ['var(--font-playfair)', 'serif'],
         headline: ['var(--font-literata)', 'serif'],
       },
       colors: {

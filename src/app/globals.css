@@ -13,16 +13,16 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 47.4% 11.2%;
 
-    --primary: 43 100% 47%; /* Turmeric Yellow */
+    --primary: 25 95% 53%; /* Burnt Orange */
     --primary-foreground: 0 0% 98%;
 
-    --secondary: 238 41% 39%; /* Indigo Blue */
+    --secondary: 180 50% 35%; /* Deep Teal */
     --secondary-foreground: 0 0% 98%;
 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
     
-    --accent: 0 79% 63%; /* Coral Pink */
+    --accent: 320 79% 63%; /* Magenta */
     --accent-foreground: 0 0% 98%;
 
     --destructive: 0 84.2% 60.2%;
