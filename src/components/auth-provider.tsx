@@ -49,7 +49,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       await firebaseSignOut(auth);
       router.push('/login');
-    } catch (error)
+    } catch (error) {
       console.error("Error during sign-out:", error);
     }
   };

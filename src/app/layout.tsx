@@ -1,3 +1,5 @@
+'use client';
+
 import type { Metadata } from 'next';
 import { Literata, Playfair_Display } from 'next/font/google';
 import './globals.css';
@@ -20,13 +22,32 @@ const literata = Literata({
   variable: '--font-literata',
 });
 
-export const metadata: Metadata = {
-  title: 'KolamChitra',
-  description: 'Blending Tradition with Technology',
-};
+// This is the correct RootLayout as a server component to hold metadata
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+       <head>
+        <title>KolamChitra</title>
+        <meta name="description" content="Blending Tradition with Technology" />
+      </head>
+      <body className={cn('font-body antialiased', playfair.variable, literata.variable)}>
+        <AuthProvider>
+          <SiteLayout>
+            {children}
+          </SiteLayout>
+          <Toaster />
+        </AuthProvider>
+      </body>
+    </html>
+  );
+}
 
+// This is the new Client Component that uses the hook
 function SiteLayout({ children }: { children: React.ReactNode }) {
-  'use client';
   const pathname = usePathname();
 
   if (pathname === '/login') {
@@ -42,23 +63,4 @@ function SiteLayout({ children }: { children: React.ReactNode }) {
         <Footer />
       </div>
   )
-}
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={cn('font-body antialiased', playfair.variable, literata.variable)}>
-        <AuthProvider>
-          <SiteLayout>
-            {children}
-          </SiteLayout>
-          <Toaster />
-        </AuthProvider>
-      </body>
-    </html>
-  );
 }
