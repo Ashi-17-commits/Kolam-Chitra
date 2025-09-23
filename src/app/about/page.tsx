@@ -5,7 +5,7 @@ export default function AboutPage() {
     <div className="bg-background">
       <div className="container py-12 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <h1 className="text-4xl font-bold font-headline tracking-tight text-foreground sm:text-6xl">About Kolam Canvas</h1>
+          <h1 className="text-4xl font-bold font-headline tracking-tight text-foreground sm:text-6xl">About Kolam Muse</h1>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
             A project dedicated to the preservation, exploration, and creative reimagining of Kolam, a traditional form of drawing from Southern India.
           </p>

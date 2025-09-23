@@ -9,7 +9,7 @@ export function Header() {
     <header className="px-4 lg:px-6 h-16 flex items-center bg-background/80 backdrop-blur-sm sticky top-0 z-50 border-b">
       <Link href="/" className="flex items-center justify-center mr-6" prefetch={false}>
         <SiteLogo className="h-8 w-8" />
-        <span className="ml-3 text-lg font-bold font-headline">Kolam Canvas</span>
+        <span className="ml-3 text-lg font-bold font-headline">Kolam Muse</span>
       </Link>
       <MainNav className="hidden md:flex" />
       <div className="ml-auto flex items-center gap-4">

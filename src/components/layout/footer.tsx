@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
             <SiteLogo className="h-6 w-6 text-muted-foreground" />
-            <span className="text-sm text-muted-foreground">&copy; 2024 Kolam AI. All rights reserved.</span>
+            <span className="text-sm text-muted-foreground">&copy; 2024 Kolam Muse. All rights reserved.</span>
           </div>
           <nav className="flex gap-4 sm:gap-6">
             <Link href="#" className="text-sm hover:text-primary underline-offset-4" prefetch={false}>
