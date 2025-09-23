@@ -6,8 +6,6 @@ const kolamImages = {
   '2': placeholderImages.find(p => p.id === 'kolam-2')!,
   '3': placeholderImages.find(p => p.id === 'kolam-3')!,
   '4': placeholderImages.find(p => p.id === 'kolam-4')!,
-  '5': placeholderImages.find(p => p.id === 'kolam-5')!,
-  '6': placeholderImages.find(p => p.id === 'kolam-6')!,
 };
 
 export const kolams: Kolam[] = [
@@ -38,19 +36,5 @@ export const kolams: Kolam[] = [
     story: 'This single, unbroken line represents the interconnectedness of all things and the cyclical nature of life. It is a meditative pattern, reminding the artist of the endless flow of energy in the universe.',
     complexity: 'intermediate',
     image: kolamImages['4'],
-  },
-  {
-    id: 'lotus-mandala',
-    name: 'Lotus Mandala',
-    story: 'The lotus is a sacred symbol of purity, enlightenment, and rebirth. This intricate mandala form is often used in meditation practices to focus the mind and represents spiritual awakening.',
-    complexity: 'advanced',
-    image: kolamImages['5'],
-  },
-  {
-    id: 'peacock-dance',
-    name: 'Peacock Dance',
-    story: 'The peacock is the national bird of India and is associated with grace, beauty, and royalty. This dynamic Kolam captures the essence of a peacock displaying its magnificent feathers.',
-    complexity: 'advanced',
-    image: kolamImages['6'],
   },
 ];
