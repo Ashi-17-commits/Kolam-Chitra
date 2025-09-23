@@ -5,7 +5,6 @@ const kolamImages = {
   '1': placeholderImages.find(p => p.id === 'kolam-1')!,
   '2': placeholderImages.find(p => p.id === 'kolam-2')!,
   '3': placeholderImages.find(p => p.id === 'kolam-3')!,
-  '4': placeholderImages.find(p => p.id === 'kolam-4')!,
   '5': placeholderImages.find(p => p.id === 'kolam-5')!,
 };
 
@@ -30,13 +29,6 @@ export const kolams: Kolam[] = [
     story: 'The fish (Meen) is a symbol of abundance and good fortune. This twin-fish Kolam is often drawn to welcome prosperity into the home and is associated with the deity Vishnu in his Matsya avatar.',
     complexity: 'intermediate',
     image: kolamImages['3'],
-  },
-  {
-    id: 'endless-knot',
-    name: 'Endless Knot',
-    story: 'This single, unbroken line represents the interconnectedness of all things and the cyclical nature of life. It is a meditative pattern, reminding the artist of the endless flow of energy in the universe.',
-    complexity: 'intermediate',
-    image: kolamImages['4'],
   },
     {
     id: 'lotus-mandala',
